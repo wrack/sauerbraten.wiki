@@ -18,7 +18,7 @@ rectangle signal generator|
 
 h2. Build Circuits
 
-First see the provided map (/map logicsom).
+First see the provided map (/map logicsim).
 As you see, a circuit should be build with one gridpower.
 If u lscan (see commands) a circuit, you have to use the gridpower it is build with.
 Input elements(I) can get input from all faces and output elements(O) do outpu on all faces.
