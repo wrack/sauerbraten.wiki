@@ -12,9 +12,9 @@ h2. Circuit Elements
 |_.type|_.element|
 |I|led|
 |IO|torch (NOR)|
-|O|* switch
-* button
-* rectangle signal generator|
+|O|switch
+button
+rectangle signal generator|
 
 h2. Build Circuits
 
