@@ -10,7 +10,7 @@ h2. Commands
 
 |_.command|_.values|_.usage|
 |/lscan||with that command you set up the circuit which you like to get simmulated
-select the circuit and do /lscan for scanning it<br>if you allready have a circuit scanned than it will be cleared first|
+select the circuit and do /lscan for scanning it<br>if you allready have a circuit scanned than it will be cleared automaticly|
 |/lset||toggles an element
 select the element which u want to toggle and do /lset to set it on or off
 u can also shoot on the element to toggle it|
