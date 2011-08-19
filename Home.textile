@@ -5,7 +5,7 @@ You have to know how to compile Sauerbraten and how to use editmode in Sauerbrat
 h2. Installation
 
 All you need to do is copy your package and data folder from sauerbraten to the downloaded sauerbraten-logic-simulator project and compile it.
-Merge them if u have modded files allready! ("compare to justice":https://github.com/wrack/sauerbraten-logic-simulator/compare/logic-simulator)
+Merge them if u have modded files allready! (<a href="https://github.com/wrack/sauerbraten-logic-simulator/compare/logic-simulator" target="_blank">compare to justice</a>)
 
 h2. Circuit Elements
 
