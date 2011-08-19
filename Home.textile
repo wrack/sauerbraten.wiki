@@ -1,8 +1,6 @@
-<a href="http://wrack.github.com/sauerbraten-logic-simulator">
 h2. Logic Circuit Simulator for Sauerbraten
-</a>
 
-You have to know how to compile Sauerbraten and how to use editmode in Sauerbraten.<br>For logic circuit examples look into the provided map /map logicsim.
+You have to know how to compile Sauerbraten and how to use editmode in Sauerbraten.<br>For logic circuit examples look into the provided map /map logicsim or visit the <a href="http://wrack.github.com/sauerbraten-logic-simulator">github page</a>
 
 h2. Installation
 
