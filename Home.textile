@@ -7,6 +7,21 @@ h2. Installation
 All you need to do is copy your package and data folder from sauerbraten to the downloaded sauerbraten-logic-simulator project and compile it.
 Merge them if u have modded files allready!
 
+h2. Circuit Elements
+|_.type|_.element|
+|I|*led|
+|IO|*torch (NOR)|
+|O|*switch *button *rectangle signal generator|
+
+h2. Build Circuits
+
+First see the provided map (/map logicsom).
+As you see, a circuit should be build with one gridpower.
+If u lscan (see commands) a circuit, you have to use the gridpower it is build with.
+Input elements(I) can get input from all faces and output elements(O) do outpu on all faces.
+Only input and output elements(IO) do output on top and get input on all other faces.
+In the provided map you will also find some examples how to build logic gates and logic circuits.
+
 h2. Commands
 
 |_.command|_.values|_.usage|
