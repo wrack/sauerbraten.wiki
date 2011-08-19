@@ -4,7 +4,8 @@ You have to know how to compile Sauerbraten and how to use editmode in Sauerbrat
 
 h2. Installation
 
-All you need to do is copy the files into your sauerbraten src folder.<br>Merge them if u have modded files allready!
+All you need to do is copy your package and data folder from sauerbraten to the downloaded sauerbraten-logic-simulator project and compile it.
+Merge them if u have modded files allready!
 
 h2. Commands
 
