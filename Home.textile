@@ -11,7 +11,8 @@ h2. Circuit Elements
 
 |_.type|_.element|
 |I|led|
-|IO|torch (NOR)|
+|IO|torch (NOR)
+radio button|
 |O|switch
 button
 rectangle signal generator|
