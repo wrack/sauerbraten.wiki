@@ -47,6 +47,7 @@ for bottons it takes one int time value as input
 which declares how long the button will stay high (ms)
 for rectangle signal generator it needs two int time values
 the first describes how long the signal stays high <nowiki>*<nowiki>|
+|/ltimestep|_int_ time(ms)|simulation timestep time in ms|
 |/lreset||resets the circuit elements to its default state<br>(the state from scan)|
 |/lclear||frees all circuit data and set renderable elements back to normal sauer render|
 <nowiki>*<nowiki> minmal time step is 1ms
