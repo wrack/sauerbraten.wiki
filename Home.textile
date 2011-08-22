@@ -37,17 +37,17 @@ select the element which u want to toggle and do /lset to set it on or off
 u can also shoot on the element to toggle it|
 |/lpause|0 or 1|could be 0 or 1<br>with /lpause 1 you pause physical upadates
 usefull if you do lsettimes to have them startet simultaneously|
-|/lsettimes|_int_ hightime <nowiki>[<nowiki>_int_ lowtime<nowiki>]<nowiki>|for bottons it takes one int time value as input
+|/lsettimes|_int_ hightime <nowiki>[<nowiki>_int_ lowtime<nowiki>]<nowiki> (ms)|for bottons it takes one int time value as input
 which declares how long the button will stay high (ms)
 for rectangle signal generator it needs two int time values
 the first describes how long the signal stays high <nowiki>*<nowiki>|
 |/lgettimes||outs the times from the selected element|
-|/lbuildtimer|_int_ hightime <nowiki>[<nowiki>_int_ lowtime<nowiki>]<nowiki>|create a binary timer input for buttons or rectangle signals
+|/lbuildtimer|_int_ hightime <nowiki>[<nowiki>_int_ lowtime<nowiki>]<nowiki> (ms)|create a binary timer input for buttons or rectangle signals
 for bottons it takes one int time value as input
 which declares how long the button will stay high (ms)
 for rectangle signal generator it needs two int time values
 the first describes how long the signal stays high <nowiki>*<nowiki>|
-|/ltimestep|_int_ time(ms)|simulation timestep time in ms|
+|/ltimestep|_int_ time (ms)|simulation timestep time in ms|
 |/lreset||resets the circuit elements to its default state<br>(the state from scan)|
 |/lclear||frees all circuit data and set renderable elements back to normal sauer render|
 <nowiki>*<nowiki> minmal time step is 1ms
