@@ -12,7 +12,8 @@ h2. Circuit Elements
 |_.type|_.element|
 |I|led|
 |IO|torch (NOR)
-radio button|
+radio button
+buffer|
 |O|switch
 button
 rectangle signal generator|
@@ -48,7 +49,7 @@ for rectangle signal generator it needs two int time values
 the first describes how long the signal stays high <nowiki>*<nowiki>|
 |/lreset||resets the circuit elements to its default state<br>(the state from scan)|
 |/lclear||frees all circuit data and set renderable elements back to normal sauer render|
-<nowiki>*<nowiki> minmal time step is round 20ms
+<nowiki>*<nowiki> minmal time step is 1ms
 
 h2. Advice
 
