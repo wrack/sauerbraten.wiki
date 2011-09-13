@@ -61,4 +61,4 @@ the first describes how long the signal stays high <nowiki>*<nowiki>|
 
 h2. Advice
 
-Before loading a new map or save the current map you should clear the circuit manualy with lclear. (this will be fixed in future)
+Have fun!
