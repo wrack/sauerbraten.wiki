@@ -56,7 +56,7 @@ for rectangle signal generator it needs two int time values
 the first describes how long the signal stays high <nowiki>*<nowiki>|
 |/ltimestep|_int_ time (ms)|simulation timestep time in ms|
 |/lreset||resets the circuit elements to its default state<br>(the state from scan)|
-|/lclear||frees all circuit data and set renderable elements back to normal sauer render|
+|/lclear||frees all circuit data, sets renderable elements back to normal sauer render and stops all speaker sounds|
 <nowiki>*<nowiki> minmal time step is 1ms
 
 h2. Advice
