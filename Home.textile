@@ -16,7 +16,8 @@ h2. Circuit Elements
 speaker|
 |IO|torch (NOR)
 radio button
-buffer|
+buffer
+punchcard|
 |O|switch
 button
 collidable button
