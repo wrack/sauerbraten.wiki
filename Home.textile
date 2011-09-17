@@ -17,12 +17,14 @@ speaker|
 |IO|torch (NOR)
 radio button
 buffer
-punchcard|
+punchcard
+InOut Bit|
 |O|switch
 button
 collidable button
 rectangle signal generator
-switchable rectangle signal generator|
+switchable rectangle signal generator
+Out Bit|
 
 h2. Build Circuits
 
