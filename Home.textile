@@ -18,13 +18,13 @@ speaker|
 radio button
 buffer
 punchcard
-InOut Bit|
+in-out bit|
 |O|switch
 button
 collidable button
 rectangle signal generator
 switchable rectangle signal generator
-Out Bit|
+out bit|
 
 h2. Build Circuits
 
