@@ -1,4 +1,6 @@
 h2. Wracks Sauerbraten
 
 Content:
-<a href="https://github.com/wrack/sauerbraten/wiki/logic-simulator" target="_blank">Logic Simulator</a>
+<a href="https://github.com/wrack/sauerbraten/wiki/logic-simulator">Logic Simulator</a>
+<a href="https://github.com/wrack/sauerbraten/wiki/library">Logic Simulator</a>
+<a href="https://github.com/wrack/sauerbraten/wiki/marching-cubes">Logic Simulator</a>
